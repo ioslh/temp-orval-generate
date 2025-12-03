@@ -1,0 +1,16 @@
+{
+  "name": "orval-generate",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "generate": "orval"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "axios": "^1.13.2",
+    "orval": "^7.17.0"
+  }
+}
